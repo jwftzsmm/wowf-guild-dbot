@@ -1,0 +1,14 @@
+{
+  "name": "wow-guild-bot",
+  "version": "0.1.0",
+  "description": "Discord bot for WoW Forever guild: crafting, raid signups, and consumables",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
